@@ -1,0 +1,11 @@
+tkinterdnd2
+pystray
+pywin32
+pillow
+pypdfium2
+pypdf
+mammoth
+markdown
+python-docx
+openpyxl
+pillow-heif
